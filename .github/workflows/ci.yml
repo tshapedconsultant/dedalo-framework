@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  opa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install OPA 1.22.4
+        run: |
+          curl -fsSL -o /usr/local/bin/opa https://github.com/open-policy-agent/opa/releases/download/v1.22.4/opa_linux_amd64_static
+          chmod +x /usr/local/bin/opa
+          opa version
+      - name: Check the published policy
+        run: opa check --strict policies/dualkey_illustrative.rego
+      - name: Test the published policy
+        run: opa test policies tests -v

@@ -1,0 +1,25 @@
+# Rights notice
+
+This repository publishes more than one kind of work. One license does not cover all of it. Nothing here is released under the MIT license.
+
+## Trademarks
+
+Dédalo™ and DGOM™ are trademarks of Andrés Lage Freire. This notice does not grant a right to use those names as a product, service, or company brand.
+
+## Whitepaper and framework text
+
+`docs/whitepaper-v6.0.pdf` and the descriptive text in this repository are © 2026 Andrés Lage Freire. All rights reserved.
+
+You may read the paper and quote short passages with attribution to Andrés Lage Freire and to Dédalo™ Unified Edition v6.0. Reproduction, modification, translation, or redistribution of the whitepaper or of the framework prose requires prior permission from the author.
+
+## Illustrative policy and tests
+
+`policies/dualkey_illustrative.rego` and `tests/dualkey_illustrative_test.rego` are an illustrative policy example, not an authorization product.
+
+You may use, copy, and modify those two files for evaluation, testing, and internal experimentation, including in a private proof of concept. That permission does not include the trademarks, the whitepaper, or a claim that a deployment implements Dédalo™ or the Dual-Key Protocol.
+
+The policy is stateless. Signature verification, nonce reservation, and tool execution are outside it, as the whitepaper states.
+
+## Companion repositories
+
+`enterprise-ai-risk` and `porto-seguro-compliance-hub` keep their own licenses. Linking to them does not relicense them.
