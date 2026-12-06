@@ -40,7 +40,7 @@ The paper's own evidence labels matter:
 
 It decides `dual_key_ok` only. It does not check cryptographic signatures, reserve nonces, or call a tool. The paper's trusted-input contract — who may build the input, who verifies signatures, who hashes the payload — sits outside this file.
 
-The paper also says a reference test suite is available on request. That suite is **not** in the PDF and is **not** in this tag. [`tests/dualkey_illustrative_test.rego`](tests/dualkey_illustrative_test.rego) was written for this publication to exercise the printed rule. It is not the requested suite.
+The paper also says a reference test suite is available on request. That suite is **not** in the PDF and is **not** in this tag. [`tests/dualkey_illustrative_test.rego`](tests/dualkey_illustrative_test.rego) was written for this publication to exercise the printed rule: two keys, payload binding, model and policy versions, the role registry, expiry, clock skew, and TTL. It is not the requested suite. A passing run is not coverage of nonce reservation, cryptographic verification, or tool execution. Those steps stay outside this policy.
 
 ```bash
 opa check --strict policies/dualkey_illustrative.rego

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Repository tests of the printed policy now also cover a changed model or policy version, a role outside the registry, a repeated role, `signature_verified == false`, an empty nonce, a TTL above `max_ttl_ns`, a future `issued_at`, a passed deadline, and a non-zero clock skew that still allows. These tests are not the reference suite named in the paper. Nonce reservation, cryptographic verification, and tool execution remain outside the Rego file.
+
 ## v6.0.0 — 2026-11 (published from the corrected PDF)
 
 Source document: `docs/whitepaper-v6.0.pdf`, file *Dédalo™ Unified Edition v6.0 (Corrected)*, 15 pages. The PDF bytes are the corrected file. They were not regenerated.
